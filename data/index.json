@@ -1,0 +1,462 @@
+{
+ "rules": {
+  "poolMin": 2,
+  "window": 40,
+  "minHistory": 15
+ },
+ "league": {
+  "offPool": [
+   {
+    "off": 0,
+    "win": 211,
+    "n": 372
+   },
+   {
+    "off": 1,
+    "win": 367,
+    "n": 688
+   },
+   {
+    "off": 2,
+    "win": 327,
+    "n": 616
+   },
+   {
+    "off": 3,
+    "win": 260,
+    "n": 516
+   }
+  ],
+  "byGame": [
+   {
+    "g": 1,
+    "n": 817,
+    "avg": 1.27
+   },
+   {
+    "g": 2,
+    "n": 751,
+    "avg": 1.63
+   },
+   {
+    "g": 3,
+    "n": 440,
+    "avg": 2.09
+   },
+   {
+    "g": 4,
+    "n": 131,
+    "avg": 2.47
+   },
+   {
+    "g": 5,
+    "n": 53,
+    "avg": 3.17
+   }
+  ],
+  "series": 728,
+  "multiGame": 556,
+  "fearless": 551,
+  "games": 1697,
+  "from": "2025-01-15",
+  "to": "2026-10-13",
+  "draftsFound": 1697
+ },
+ "teams": [
+  {
+   "id": "47497",
+   "name": "100 Thieves",
+   "games": 69,
+   "replays": 6
+  },
+  {
+   "id": "4035",
+   "name": "BNK FearX",
+   "games": 102,
+   "replays": 6
+  },
+  {
+   "id": "47351",
+   "name": "Cloud9 Kia",
+   "games": 142,
+   "replays": 6
+  },
+  {
+   "id": "47499",
+   "name": "Dignitas",
+   "games": 66,
+   "replays": 6
+  },
+  {
+   "id": "52416",
+   "name": "Disguised",
+   "games": 85,
+   "replays": 6
+  },
+  {
+   "id": "3483",
+   "name": "DN FREECS",
+   "games": 83,
+   "replays": 6
+  },
+  {
+   "id": "48179",
+   "name": "Dplus KIA",
+   "games": 129,
+   "replays": 6
+  },
+  {
+   "id": "47961",
+   "name": "DRX",
+   "games": 95,
+   "replays": 6
+  },
+  {
+   "id": "48070",
+   "name": "Fluxo W7M",
+   "games": 30,
+   "replays": 3
+  },
+  {
+   "id": "340",
+   "name": "FlyQuest",
+   "games": 109,
+   "replays": 6
+  },
+  {
+   "id": "47376",
+   "name": "Fnatic",
+   "games": 116,
+   "replays": 6
+  },
+  {
+   "id": "47389",
+   "name": "FURIA",
+   "games": 54,
+   "replays": 6
+  },
+  {
+   "id": "47380",
+   "name": "G2 Esports",
+   "games": 117,
+   "replays": 6
+  },
+  {
+   "id": "47558",
+   "name": "Gen.G Esports",
+   "games": 115,
+   "replays": 6
+  },
+  {
+   "id": "53168",
+   "name": "GIANTX",
+   "games": 104,
+   "replays": 6
+  },
+  {
+   "id": "406",
+   "name": "Hanwha Life Esports",
+   "games": 113,
+   "replays": 6
+  },
+  {
+   "id": "54284",
+   "name": "Isurus",
+   "games": 50,
+   "replays": 6
+  },
+  {
+   "id": "53165",
+   "name": "Karmine Corp",
+   "games": 160,
+   "replays": 6
+  },
+  {
+   "id": "407",
+   "name": "KT Rolster",
+   "games": 109,
+   "replays": 6
+  },
+  {
+   "id": "47757",
+   "name": "LEVIATÁN",
+   "games": 39,
+   "replays": 5
+  },
+  {
+   "id": "47960",
+   "name": "LOUD",
+   "games": 57,
+   "replays": 6
+  },
+  {
+   "id": "54198",
+   "name": "LYON",
+   "games": 90,
+   "replays": 6
+  },
+  {
+   "id": "20484",
+   "name": "Maryville University",
+   "games": 14,
+   "replays": 4
+  },
+  {
+   "id": "47619",
+   "name": "Movistar KOI",
+   "games": 131,
+   "replays": 6
+  },
+  {
+   "id": "55749",
+   "name": "Natus Vincere",
+   "games": 47,
+   "replays": 5
+  },
+  {
+   "id": "52747",
+   "name": "NONGSHIM RED FORCE",
+   "games": 115,
+   "replays": 6
+  },
+  {
+   "id": "52817",
+   "name": "OKSavingsBank BRION",
+   "games": 96,
+   "replays": 6
+  },
+  {
+   "id": "3389",
+   "name": "Pain Gaming",
+   "games": 62,
+   "replays": 6
+  },
+  {
+   "id": "52573",
+   "name": "RED Kalunga",
+   "games": 63,
+   "replays": 6
+  },
+  {
+   "id": "106",
+   "name": "Rogue",
+   "games": 29,
+   "replays": 2
+  },
+  {
+   "id": "56389",
+   "name": "Sentinels",
+   "games": 43,
+   "replays": 6
+  },
+  {
+   "id": "52661",
+   "name": "Shifters",
+   "games": 80,
+   "replays": 6
+  },
+  {
+   "id": "53073",
+   "name": "Shopify Rebellion",
+   "games": 93,
+   "replays": 6
+  },
+  {
+   "id": "353",
+   "name": "SK Gaming",
+   "games": 66,
+   "replays": 4
+  },
+  {
+   "id": "47494",
+   "name": "T1",
+   "games": 107,
+   "replays": 6
+  },
+  {
+   "id": "47435",
+   "name": "Team Heretics",
+   "games": 86,
+   "replays": 6
+  },
+  {
+   "id": "47363",
+   "name": "Team Liquid Alienware",
+   "games": 112,
+   "replays": 6
+  },
+  {
+   "id": "47370",
+   "name": "Team Vitality",
+   "games": 98,
+   "replays": 6
+  },
+  {
+   "id": "48173",
+   "name": "Vivo Keyd Stars",
+   "games": 62,
+   "replays": 6
+  }
+ ],
+ "cloud9": "47351",
+ "defaultOpp": "340",
+ "champions": [
+  "",
+  "Aatrox",
+  "Ahri",
+  "Akali",
+  "Alistar",
+  "Ambessa",
+  "Amumu",
+  "Anivia",
+  "Annie",
+  "Aphelios",
+  "Ashe",
+  "Aurelion Sol",
+  "Aurora",
+  "Azir",
+  "Bard",
+  "Blitzcrank",
+  "Brand",
+  "Braum",
+  "Caitlyn",
+  "Camille",
+  "Cassiopeia",
+  "Cho'Gath",
+  "Corki",
+  "Darius",
+  "Diana",
+  "Dr. Mundo",
+  "Draven",
+  "Ekko",
+  "Elise",
+  "Ezreal",
+  "Fiddlesticks",
+  "Fiora",
+  "Galio",
+  "Gangplank",
+  "Garen",
+  "Gnar",
+  "Gragas",
+  "Gwen",
+  "Hecarim",
+  "Hwei",
+  "Irelia",
+  "Ivern",
+  "Janna",
+  "Jarvan IV",
+  "Jax",
+  "Jayce",
+  "Jhin",
+  "Jinx",
+  "K'Sante",
+  "Kai'Sa",
+  "Kalista",
+  "Karma",
+  "Karthus",
+  "Kassadin",
+  "Kennen",
+  "Kha'Zix",
+  "Kindred",
+  "Kled",
+  "Kog'Maw",
+  "LeBlanc",
+  "Lee Sin",
+  "Leona",
+  "Lillia",
+  "Lissandra",
+  "Locke",
+  "Lucian",
+  "Lulu",
+  "Lux",
+  "Malphite",
+  "Malzahar",
+  "Maokai",
+  "Mel",
+  "Milio",
+  "Miss Fortune",
+  "Mordekaiser",
+  "Morgana",
+  "Naafiri",
+  "Nami",
+  "Nasus",
+  "Nautilus",
+  "Neeko",
+  "Nidalee",
+  "Nilah",
+  "Nocturne",
+  "Olaf",
+  "Orianna",
+  "Ornn",
+  "Pantheon",
+  "Poppy",
+  "Pyke",
+  "Qiyana",
+  "Quinn",
+  "Rakan",
+  "Rammus",
+  "Rek'Sai",
+  "Rell",
+  "Renata Glasc",
+  "Renekton",
+  "Riven",
+  "Rumble",
+  "Ryze",
+  "Sejuani",
+  "Senna",
+  "Seraphine",
+  "Sett",
+  "Shen",
+  "Shyvana",
+  "Singed",
+  "Sion",
+  "Sivir",
+  "Skarner",
+  "Smolder",
+  "Sona",
+  "Soraka",
+  "Swain",
+  "Sylas",
+  "Syndra",
+  "Tahm Kench",
+  "Taliyah",
+  "Talon",
+  "Taric",
+  "Thresh",
+  "Tristana",
+  "Trundle",
+  "Tryndamere",
+  "Twisted Fate",
+  "Twitch",
+  "Udyr",
+  "Urgot",
+  "Varus",
+  "Vayne",
+  "Veigar",
+  "Vex",
+  "Vi",
+  "Viego",
+  "Viktor",
+  "Vladimir",
+  "Volibear",
+  "Warwick",
+  "Wukong",
+  "Xayah",
+  "Xerath",
+  "Xin Zhao",
+  "Yasuo",
+  "Yone",
+  "Yorick",
+  "Yunara",
+  "Yuumi",
+  "Zaahen",
+  "Zac",
+  "Zed",
+  "Zeri",
+  "Ziggs",
+  "Zilean",
+  "Zoe",
+  "Zyra"
+ ],
+ "note": "Derived from the official GRID data of the Sky's The Limit 2026 hackathon."
+}
