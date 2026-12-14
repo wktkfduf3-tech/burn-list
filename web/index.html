@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Burn List - Fearless series planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="brand">
+        <h1>BURN LIST</h1>
+        <p>Fearless series planner for Cloud9 draft prep</p>
+    </div>
+    <div class="controls">
+        <label>Opponent <select id="opp"></select></label>
+        <label>Series <select id="series"></select></label>
+        <button id="clear" type="button">Clear board</button>
+    </div>
+</header>
+<main>
+    <section class="left">
+        <div id="board" class="card"></div>
+        <div id="pools" class="card"></div>
+    </section>
+    <section class="right">
+        <div id="fuel" class="card"></div>
+        <div id="live" class="card"></div>
+        <div id="plan" class="card"></div>
+        <div id="steal" class="card"></div>
+        <div id="habits" class="card"></div>
+    </section>
+</main>
+<footer id="note"></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
